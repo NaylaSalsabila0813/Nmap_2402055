@@ -1,0 +1,23 @@
+HASIL NMAP https://www.kemenag.go.id/
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-07-21 08:52 +0700
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Unable to split netmask from target expression: "https://www.kemenag.go.id/"
+NSE: Script Post-scanning.
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Initiating NSE at 08:52
+Completed NSE at 08:52, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+WARNING: No targets were specified, so 0 hosts scanned.
+Nmap done: 0 IP addresses (0 hosts up) scanned in 4.51 seconds
+           Raw packets sent: 0 (0B) | Rcvd: 0 (0B)

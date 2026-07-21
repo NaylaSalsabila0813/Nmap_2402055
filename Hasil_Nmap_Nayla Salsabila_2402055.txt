@@ -1,0 +1,82 @@
+HASIL NMAP www.bgn.go.id
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-07-21 08:22 +0700
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 08:22
+Completed NSE at 08:22, 0.00s elapsed
+Initiating NSE at 08:22
+Completed NSE at 08:22, 0.00s elapsed
+Initiating NSE at 08:22
+Completed NSE at 08:22, 0.00s elapsed
+Initiating Parallel DNS resolution of 1 host. at 08:22
+Completed Parallel DNS resolution of 1 host. at 08:22, 0.07s elapsed
+Initiating Ping Scan at 08:22
+Scanning www.nasa.gov (192.0.66.108) [4 ports]
+Completed Ping Scan at 08:22, 0.10s elapsed (1 total hosts)
+Initiating Parallel DNS resolution of 1 host. at 08:22
+Completed Parallel DNS resolution of 1 host. at 08:23, 0.51s elapsed
+Initiating SYN Stealth Scan at 08:23
+Scanning www.nasa.gov (192.0.66.108) [1000 ports]
+Discovered open port 443/tcp on 192.0.66.108
+Discovered open port 80/tcp on 192.0.66.108
+Completed SYN Stealth Scan at 08:23, 32.92s elapsed (1000 total ports)
+Initiating Service scan at 08:23
+Scanning 2 services on www.nasa.gov (192.0.66.108)
+Completed Service scan at 08:23, 11.26s elapsed (2 services on 1 host)
+Initiating OS detection (try #1) against www.nasa.gov (192.0.66.108)
+Retrying OS detection (try #2) against www.nasa.gov (192.0.66.108)
+Initiating Traceroute at 08:23
+Completed Traceroute at 08:23, 3.11s elapsed
+Initiating Parallel DNS resolution of 10 hosts. at 08:23
+Completed Parallel DNS resolution of 10 hosts. at 08:23, 0.16s elapsed
+NSE: Script scanning 192.0.66.108.
+Initiating NSE at 08:23
+Completed NSE at 08:24, 21.17s elapsed
+Initiating NSE at 08:24
+Completed NSE at 08:25, 44.24s elapsed
+Initiating NSE at 08:25
+Completed NSE at 08:25, 0.00s elapsed
+Nmap scan report for www.nasa.gov (192.0.66.108)
+Host is up (0.15s latency).
+Other addresses for www.nasa.gov (not scanned): 2a04:fa87:fffd::c000:426c
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     nginx
+| http-methods: 
+|_  Supported Methods: GET HEAD
+|_http-title: Did not follow redirect to https://www.nasa.gov/
+443/tcp open  ssl/http nginx
+|_http-title: NASA
+|_http-generator: WordPress 7.0.2
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: IPCop 2.0 (Linux 2.6.32) (94%), Linux 2.6.32 (94%), Synology DiskStation Manager 7.1 (94%), Tiandy NVR (94%), Linux 3.2 (92%), Linux 4.18 (92%), Linux 4.9 (92%), Linux 5.4 (92%), Linux 3.18 (92%), D-Link DSL-2890AL ADSL router (91%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 11 hops
+TCP Sequence Prediction: Difficulty=258 (Good luck!)
+IP ID Sequence Generation: All zeros
+
+TRACEROUTE (using port 443/tcp)
+HOP RTT       ADDRESS
+1   11.00 ms  10.189.124.193
+2   ...
+3   137.00 ms 10.83.90.65
+4   44.00 ms  10.83.90.217
+5   55.00 ms  114-0-63-214.resources.indosat.com (114.0.63.214)
+6   64.00 ms  114-0-63-217.resources.indosat.com (114.0.63.217)
+7   74.00 ms  114-0-63-226.resources.indosat.com (114.0.63.226)
+8   85.00 ms  114-4-16-181.resources.indosat.com (114.4.16.181)
+9   95.00 ms  114-0-116-19.resources.indosat.com (114.0.116.19)
+10  104.00 ms 114-0-78-205.resources.indosat.com (114.0.78.205)
+11  95.00 ms  192.0.66.108
+
+NSE: Script Post-scanning.
+Initiating NSE at 08:25
+Completed NSE at 08:25, 0.00s elapsed
+Initiating NSE at 08:25
+Completed NSE at 08:25, 0.00s elapsed
+Initiating NSE at 08:25
+Completed NSE at 08:25, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 128.34 seconds
+           Raw packets sent: 2130 (97.780KB) | Rcvd: 198 (10.960KB)
